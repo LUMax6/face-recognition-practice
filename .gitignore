@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.local-deps/
+data/
+prepared/
+models/
+*.sqlite3*
+evaluation.json
+prepared_orl/
+demo_samples/
